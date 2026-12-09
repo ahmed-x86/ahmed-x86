@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Ahmed (ahmed-x86)
+# Hi, I'm Ahmed (ahmed-x86)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ahmed-x86&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
@@ -11,102 +11,41 @@
 
 ---
 
-# 🧑‍💻 About Me
+# About Me
 
-🐧 **Linux Enthusiast** obsessed with customizing and pushing Linux to its limits.  
-⚙️ I enjoy automation, scripting, and building tools that simplify development workflows.  
-🧠 Interested in **Cyber Security, and system internals**.  
+**Linux Enthusiast** who loves pushing Linux to its limits.  
+I enjoy automation, scripting, and building tools that simplify development workflows.  
+Interested in **system internals** and low-level programming.  
 
 Currently working on improving developer workflows on **Linux and Windows**.
 
-🌐 **Check out my personal website:** [ahmed-x86.github.io](https://ahmed-x86.github.io/)
+**Check out my personal website:** [ahmed-x86.github.io](https://ahmed-x86.github.io/)
 ---
 
 
-# 🐧 My Linux Setup
+# Featured Projects
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ahmed-x86/hyprland_dotfiles/main/screenshot_2026-02-07_19-23-34.png" width="32%" />
-  <img src="https://raw.githubusercontent.com/ahmed-x86/hyprland_dotfiles/main/screenshot_2026-02-07_10-21-48.png" width="32%" />
-  <img src="https://raw.githubusercontent.com/ahmed-x86/hyprland_dotfiles/main/screenshot_2026-02-07_17-03-54.png" width="32%" />
-</p>
+## Tux Store
 
+https://github.com/ahmed-x86/tux_store
 
-**OS:** Arch Linux (BTW)  
-**WM:** Hyprland  
-**Bar:** Waybar  
-**Editor:** Neovim  
-**Terminal:** Foot / Kitty  
-
-I spend a lot of time **building custom tools**.
+More than just a **package manager GUI**.
 
 ---
 
-# 🚀 Featured Projects
+## Useful Tool
 
-## 🧠 Assembly Development Environment
-📦 **Make VS Code support Assembly on Windows and Linux easily**
+https://github.com/ahmed-x86/ahmed_x86_asm
 
-🔗 https://github.com/ahmed-x86/asm
+A **VS Code / VSCodium extension** that enables several **Assembly** languages on **Windows, Linux and macOS** with ease.
 
-Features:
-
-- Automatic NASM installation
-- Windows + Linux support
-- One command installation
-- Designed for students learning Assembly
-## for linux
-
-```bash
-bash <(curl -sSL [https://raw.githubusercontent.com/ahmed-x86/asm/main/install-linux.sh](https://raw.githubusercontent.com/ahmed-x86/asm/main/install-linux.sh))
-```
-### for windows
-```powershell
-irm https://raw.githubusercontent.com/ahmed-x86/asm/refs/heads/main/install-windows.ps1 | iex
-```
-### for windows 7
-```powershell
-irm https://raw.githubusercontent.com/ahmed-x86/asm/refs/heads/main/install-windows7.ps1 | iex
-```
-
+The university asked me to install a program on Windows just to run **Irvine32** Assembly. I said no 🙂 — so I built this instead, and it works everywhere without the hassle.
 
 ---
 
-## 🎨 Hyprland Dotfiles
+## Useful Scripts Collection
 
-🔗 https://github.com/ahmed-x86/hyprland_dotfiles
-
-My personal **Hyprland rice configuration**.
-
-Includes:
-
-- Waybar configuration
-- Keybindings
-- Window rules
-- Custom themes
-- Optimized workflow
-
-Perfect if you want a **clean Arch + Hyprland setup**.
-
----
-
-## 🔋 Mobile Charge Indicator (Waybar)
-
-🔗 https://github.com/ahmed-x86/mobile_charge_indicator_waybar
-
-A **Waybar module** that shows the **charging status of your phone**.
-
-Features:
-
-- Detects phone connection
-- Shows charging state
-- Clean integration with Waybar
-
----
-
-## ⚡ Useful Scripts Collection
-
-🔗 https://github.com/ahmed-x86/my_scripts
+https://github.com/ahmed-x86/my_scripts
 
 A collection of useful scripts I wrote for:
 
@@ -117,7 +56,7 @@ A collection of useful scripts I wrote for:
 
 ---
 
-# 🧰 Tech Stack
+# Tech Stack
 
 ### Languages
 <p>
@@ -136,7 +75,7 @@ A collection of useful scripts I wrote for:
 
 ---
 
-# 💻 Operating Systems Experience
+# Operating Systems Experience
 
 <p align="center">
 
@@ -151,37 +90,3 @@ A collection of useful scripts I wrote for:
 <img src="https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
 
 </p>
-
----
-
-
-# 🎯 (Principles)
-
-<p align="center">
-  
-> **"Free Software, Free Society."**  
-> — Richard Stallman
-
-</p>
-
----
-
-# ⚡ Fun Fact
-
-
-I once thought Arch Linux was impossible to use.
-
-Now...
-
-I use Arch BTW.
-
-
----
-
-<p align="center">
-🔥 Powered by Linux • Built with passion • Driven by curiosity
-</p>
-
-
----
-
